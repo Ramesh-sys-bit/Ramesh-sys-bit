@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Ramesh A Suthar 👋
 
-<!--
-**Ramesh-sys-bit/Ramesh-sys-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BCA Student | Aspiring Full Stack Developer | Bengaluru**
 
-Here are some ideas to get you started:
+I'm a BCA 2nd year student at SFS College (Autonomous) learning both Frontend & Backend development with Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 **Skills:** Python, OOP, DSA, SQL, MySQL, HTML, CSS, JavaScript (Learning)
+🚀 **Intern:** Digital Marketing (Smart Image Uploader - Python)
+📍 Electronic City, Bengaluru
+
+#### 🔥 My Projects
+- **Smart Image Uploader** - Python desktop app for bulk image uploads
+- **Portfolio Website** - (Coming soon - HTML/CSS/JS)
+
+#### 📫 Connect with me
+- Email: rameshasuthar04@gmail.com
+- LinkedIn: linkedin.com/in/ramesh048
+- GitHub: github.com/Ramesh-sys-bit
+
+🌱 Currently Learning: Backend (Python) + Frontend (HTML, CSS, JS)
+⚡ Fun fact: PUC 95.33%
